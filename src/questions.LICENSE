@@ -4,6 +4,12 @@ published under the MIT License. The entries themselves come from the
 public 1point3acres daily-question bank maintained by
 https://github.com/eagleoflqj/p1a3_script.
 
+Six later questions were added from the same public bank as published
+in the 1p3a_qa library (version 194) and the May 2026 compilation at
+https://feellikelearning.com/zh-hans/posts/1p3a-daily-quiz-answers/.
+Where two public sources disagreed on an answer, both answer texts are
+kept so the matcher can use whichever option the site shows.
+
 MIT License
 
 Copyright (c) 2022 Jason Lyu
